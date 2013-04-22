@@ -35,3 +35,5 @@
 `/lca remove (channel)` - チャンネルを削除します。
 
 `/lca format (channel) (format)` - チャンネルのメッセージフォーマットを設定します。
+
+`/lca moderator (channel) (format)` - チャンネルのモデレーターを設定します。
