@@ -23,9 +23,9 @@
 * `/ch ban (name)` - 指定した人をチャンネルチャットからBANします。
 * `/ch pardon (name)` - 指定した人のBANを解除します。
 * `/ch remove` - チャンネルを削除します。
-* `/ch format (format)` - チャンネルのメッセージフォーマットを設定します。キーワード付きで設定できます。詳細は後述。
-* `/ch moderator (player...)` - チャンネルのモデレーターを設定します。複数人をいっぺんに指定可能です。モデレーターから外す人は、名前の前にマイナス「-」を付けてください。
-* `/ch option (key=value...)` - チャンネルのオプションを設定します。オプションの詳細は後述。
+* `/ch format (format)` - チャンネルのメッセージフォーマットを設定します。キーワード付きで設定できます。<a href="https://github.com/ucchyocean/LunaChat/wiki/Commands#-4">詳細は後述</a>。
+* `/ch moderator (player...)` - チャンネルのモデレーターを設定します。複数人をいっぺんに指定可能です。モデレーターから外す人は、名前の前にマイナス「-」を付けてください。<a href="https://github.com/ucchyocean/LunaChat/wiki/Commands#-6">詳細は後述</a>。
+* `/ch option (key=value...)` - チャンネルのオプションを設定します。<a href="https://github.com/ucchyocean/LunaChat/wiki/Commands#-5">詳細は後述</a>。
 
 ## 管理者用コマンド
 
