@@ -83,3 +83,114 @@
 * 例3）モデレーターから、ucchy を除外する（ucchy はモデレーターから一般参加者になる）。
 
 `/ch moderator -ucchy`
+
+
+***
+
+## パーミッションノード一覧
+
+
+<table>
+  <tbody>
+    <tr>
+      <th>コマンド</th>
+      <th>パーミッション</th>
+      <th>デフォルト権限設定</th>
+    </tr>
+    <tr>
+      <td>/ch join</td>
+      <td>lunachat.join</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch leave</td>
+      <td>lunachat.leave</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch list</td>
+      <td>lunachat.list</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch invite</td>
+      <td>lunachat.invite</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch accept</td>
+      <td>lunachat.accept</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch deny</td>
+      <td>lunachat.deny</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch kick</td>
+      <td>lunachat.kick</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch ban</td>
+      <td>lunachat.ban</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch pardon</td>
+      <td>lunachat.pardon</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch info</td>
+      <td>lunachat.info</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch create</td>
+      <td>lunachat.create</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch remove</td>
+      <td>lunachat.remove</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch format</td>
+      <td>lunachat.format</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch moderator</td>
+      <td>lunachat.moderator</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch option</td>
+      <td>lunachat.option</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch message</td>
+      <td>lunachat.message</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch reply</td>
+      <td>lunachat.reply</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch reload を除く、全てのコマンド</td>
+      <td>lunachat.*</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch reload</td>
+      <td>lunachat.reload</td>
+      <td>OPのみ</td>
+    </tr>
+  </tbody>
+</table>
