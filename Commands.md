@@ -64,6 +64,8 @@
 * `password` - チャンネルのパスワード（空にすることで、パスワード認証なしになります。）
 * `visible` - チャンネルのリストに表示するかどうかを、true/false で指定
 * `color` - チャンネルのチャンネルカラーを指定（キーワード`%color`で使用できます。）
+* `broadcast` - チャンネルをブロードキャストチャンネル（発言内容が全プレイヤーに表示される）に設定するかどうか、true/false で指定
+* `range` - チャンネルの可聴範囲指定　broadcast=false の場合は無視されます。range=world でワールドチャット、range=30 で30マスの範囲チャットになります。
 
 指定例）`/ch option description=パスワードつきの部屋だよ！ password=12345 visible=true color=red`
 
