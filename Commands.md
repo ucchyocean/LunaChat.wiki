@@ -4,7 +4,8 @@
 
 ## 一般ユーザー用コマンド
 
-コマンド lunachat、省略形 ch、デフォルトで全ユーザーが使用可能です。
+#### lunachatコマンド
+コマンド lunachat、省略形 ch または lc、デフォルトで全ユーザーが使用可能です。
 
 * `/ch create (channel) [description]` - チャンネルを作成します。
 * `/ch join (channel)` - チャンネルに参加します。
@@ -13,6 +14,23 @@
 * `/ch info [channel]` - チャンネルの情報を表示します。<br />オンラインのメンバーは白で、オフラインのメンバーはグレーで表示されます。<br />チャンネルモデレーターは、名前の前に「@」が付いています。
 * `/ch accept` - 招待を受けてチャンネルチャットに入室します。
 * `/ch deny` - 招待を拒否します。
+
+#### msgコマンド（tellコマンド）
+1:1チャット用コマンド message、省略形 msg または tell、デフォルトで全ユーザーが使用可能です。
+※ デフォルトの tellコマンドの挙動を上書きします。
+
+* `/tell (name) [message]` - 指定した人との1:1チャットを開始・送信します。
+
+#### rコマンド
+1:1チャット返信用コマンド reply、省略形 r、デフォルトで全ユーザーが使用可能です。
+
+* `/r [message]` - 受信した1:1チャットに返信します。
+
+#### jpコマンド
+日本語変換オンオフコマンド lcjapanize、省略形 japanize または jp、デフォルトで全ユーザーが使用可能です。
+
+* `/jp off` - 自分のチャット日本語変換をオフにします。海外圏プレイヤーへの応対など、英語を喋りたいときにお使いください。
+* `/jp on` - 自分のチャット日本語変換をオンにします。
 
 ## チャンネルモデレーター用コマンド
 
@@ -31,7 +49,8 @@
 
 * `/ch template  (number) (template...)` - メッセージフォーマットのテンプレートを登録します。<br />テンプレートを使用するには、`/ch format (format)`コマンドで、置き換えキーワード`%`の後にテンプレート番号を書いて設定してください。
 * `/ch reload` - config.ymlの再読み込みをします。
-
+* `/jp (name) off` - 指定したプレイヤーのチャット日本語変換をオフにします。
+* `/jp (name) on` - 指定したプレイヤーのチャット日本語変換をオンにします。
 
 
 ***
@@ -45,8 +64,8 @@
 * `%ch` - チャンネル名
 * `%username` - ユーザー名
 * `%msg` - メッセージ（発言内容）
-* `%prefix` - PermissionsExに設定するprefix
-* `%suffix` - PermissionsExに設定するsuffix
+* `%prefix` - PermissionsExに設定するprefix（Vaultがロードされている必要があります）
+* `%suffix` - PermissionsExに設定するsuffix（Vaultがロードされている必要があります）
 * `%color` - チャンネルカラー（設定されていなければ、白）
 * `&?` - カラーコード
 
@@ -178,13 +197,18 @@
       <td>全てのプレイヤー</td>
     </tr>
     <tr>
-      <td>/ch message</td>
+      <td>/tell</td>
       <td>lunachat.message</td>
       <td>全てのプレイヤー</td>
     </tr>
     <tr>
-      <td>/ch reply</td>
+      <td>/r</td>
       <td>lunachat.reply</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/jp on|off</td>
+      <td>lunachat.japanize</td>
       <td>全てのプレイヤー</td>
     </tr>
     <tr>
@@ -200,6 +224,11 @@
     <tr>
       <td>/ch reload</td>
       <td>lunachat.reload</td>
+      <td>OPのみ</td>
+    </tr>
+    <tr>
+      <td>/jp (name) on|off</td>
+      <td>lunachat.japanize-other</td>
       <td>OPのみ</td>
     </tr>
   </tbody>
