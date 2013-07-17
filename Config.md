@@ -18,6 +18,11 @@
       <td>チャンネルチャットの発言内容を、ログに残すかどうか</td>
     </tr>
     <tr>
+      <td>displayChatOnConsole</td>
+      <td>false</td>
+      <td>チャンネルチャットの発言内容を、サーバーコンソールに表示するかどうか</td>
+    </tr>
+    <tr>
       <td>globalMarker</td>
       <td>'!'</td>
       <td>グローバルマーカー。これが発言の頭に入っている場合は、一時的にグローバル発言になる</td>
@@ -35,7 +40,7 @@
     <tr>
       <td>createChannelOnJoinCommand</td>
       <td>true</td>
-      <td>`/ch join` コマンドで存在しないチャンネルを指定したときに、チャンネルを新規作成して入室するかどうか</td>
+      <td>/ch join コマンドで存在しないチャンネルを指定したときに、チャンネルを新規作成して入室するかどうか</td>
     </tr>
     <tr>
       <td>globalChannel</td>
@@ -43,9 +48,19 @@
       <td>通常のチャットの代わりに、既定として使用するグローバルチャンネル。通常のチャットを使用する場合は、から文字列 「''」 を指定すること。</td>
     </tr>
     <tr>
+      <td>forceJoinChannels</td>
+      <td>[] (設定なし)</td>
+      <td>サーバーに参加したユーザーに必ず参加させるチャンネル。グローバルチャンネルとは別で指定できる。</td>
+    </tr>
+    <tr>
       <td>ngword</td>
       <td>[] (設定なし)</td>
       <td>NGワード設定。ここに設定されたワードを発言したプレイヤーは、NGワード部分がマスクされる。</td>
+    </tr>
+    <tr>
+      <td>sendBroadcastChannelChatToDynmap</td>
+      <td>true</td>
+      <td>ブロードキャストチャンネルの発言内容を、dynmapに送信するかどうか。dynmapがロードされていない場合は、この設定は無視される（false扱い）。</td>
     </tr>
     <tr>
       <td>ngwordAction</td>
@@ -71,6 +86,11 @@
       <td>japanizeLine2Format</td>
       <td>&6[JP] %japanize</td>
       <td>japanizeDisplayLine が 2 のときの、2行目の表示フォーマットを設定する。</td>
+    </tr>
+    <tr>
+      <td>noneJapanizeMarker</td>
+      <td>'#'</td>
+      <td>ノンジャパナイズマーカー。これが発言の頭に入っている場合は、一時的にjapanizeを実行しない</td>
     </tr>
   </tbody>
 </table>
