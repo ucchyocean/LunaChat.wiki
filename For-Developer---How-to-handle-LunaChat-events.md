@@ -1,7 +1,7 @@
 # 開発者向け情報 - LunaChatのカスタムイベント
 
 LunaChatのカスタムイベントは、下記の一覧表にまとめます。<br/>
-いずれもCancellableが実装されており、`event.setCancel(true);` で処理をキャンセルさせることが可能になっております。
+いずれもCancellableが実装されており、`event.setCancelled(true);` で処理をキャンセルさせることが可能になっております。
 
 <table border="1" cellspacing="0" cellpadding="0">
 	<tbody>
