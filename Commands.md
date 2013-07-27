@@ -115,6 +115,8 @@
 ## パーミッションノード一覧
 
 
+**lunachat権限ノード**
+
 <table>
   <tbody>
     <tr>
@@ -213,24 +215,42 @@
       <td>全てのプレイヤー</td>
     </tr>
     <tr>
-      <td>/ch template、/ch reload を除く全てのコマンド</td>
+      <td>この表に書かれている全てのコマンド権限</td>
       <td>lunachat.*</td>
       <td>全てのプレイヤー</td>
     </tr>
+  </tbody>
+</table>
+
+**lunachat-admin権限ノード**
+
+<table>
+  <tbody>
+    <tr>
+      <th>コマンド</th>
+      <th>パーミッション</th>
+      <th>デフォルト権限設定</th>
+    </tr>
     <tr>
       <td>/ch template</td>
-      <td>lunachat.template</td>
+      <td>lunachat-admin.template</td>
       <td>OPのみ</td>
     </tr>
     <tr>
       <td>/ch reload</td>
-      <td>lunachat.reload</td>
+      <td>lunachat-admin.reload</td>
       <td>OPのみ</td>
     </tr>
     <tr>
       <td>/jp (name) on|off</td>
-      <td>lunachat.japanize-other</td>
+      <td>lunachat-admin.japanize-other</td>
+      <td>OPのみ</td>
+    </tr>
+    <tr>
+      <td>この表に書かれている全てのコマンド権限</td>
+      <td>lunachat-admin.*</td>
       <td>OPのみ</td>
     </tr>
   </tbody>
 </table>
+
