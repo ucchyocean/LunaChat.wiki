@@ -174,6 +174,26 @@
       <td>全てのプレイヤー</td>
     </tr>
     <tr>
+      <td>/ch mute</td>
+      <td>lunachat.mute</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch unmute</td>
+      <td>lunachat.unmute</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch hide</td>
+      <td>lunachat.hide</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch unhide</td>
+      <td>lunachat.unhide</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
       <td>/ch info</td>
       <td>lunachat.info</td>
       <td>全てのプレイヤー</td>
