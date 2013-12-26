@@ -16,6 +16,7 @@
 * `/ch deny` - 招待を拒否します。
 * `/ch hide [channel]` - 指定したチャンネルの発言内容を非表示にします。<br />チャンネルの指定を省略すると、現在自分が居るチャンネルが非表示になります。
 * `/ch unhide [channel]` - 指定したチャンネルの発言内容を表示に戻します。
+* `/ch` または `/ch help` - ヘルプを表示します。
 
 #### msgコマンド（tellコマンド）
 1:1チャット用コマンド message、省略形 msg または tell、デフォルトで全ユーザーが使用可能です。<br/>
@@ -241,7 +242,56 @@
     <tr>
       <td>この表に書かれている全てのコマンド権限</td>
       <td>lunachat.*</td>
+      <td>　</td>
+    </tr>
+  </tbody>
+</table>
+
+**lunachat.option権限ノード**
+
+チャンネルのオプション設定の変更権限についてのノードです。
+
+<table>
+  <tbody>
+    <tr>
+      <th>コマンド</th>
+      <th>パーミッション</th>
+      <th>デフォルト権限設定</th>
+    </tr>
+    <tr>
+      <td>/ch option description=...</td>
+      <td>lunachat.option.description</td>
       <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch option color=...</td>
+      <td>lunachat.option.color</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch option broadcast=...</td>
+      <td>lunachat.option.broadcast</td>
+      <td>OPのみ</td>
+    </tr>
+    <tr>
+      <td>/ch option range=...</td>
+      <td>lunachat.option.range</td>
+      <td>OPのみ</td>
+    </tr>
+    <tr>
+      <td>/ch option password=...</td>
+      <td>lunachat.option.password</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch option visible=...</td>
+      <td>lunachat.option.visible</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>この表に書かれている全てのコマンド権限</td>
+      <td>lunachat.option.*</td>
+      <td>　</td>
     </tr>
   </tbody>
 </table>
@@ -273,7 +323,7 @@
     <tr>
       <td>この表に書かれている全てのコマンド権限</td>
       <td>lunachat-admin.*</td>
-      <td>OPのみ</td>
+      <td>　</td>
     </tr>
   </tbody>
 </table>
