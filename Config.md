@@ -8,6 +8,11 @@
       <th>説明</th>
     </tr>
     <tr>
+      <td>enableChannelChat</td>
+      <td>true</td>
+      <td>チャンネルチャット機能を利用可能にするかどうか</td>
+    </tr>
+    <tr>
       <td>noJoinAsGlobal</td>
       <td>true</td>
       <td>チャンネルチャットに入っていない人の発言を、グローバルとして扱うかどうか</td>
@@ -53,14 +58,29 @@
       <td>サーバーに参加したユーザーに必ず参加させるチャンネル。グローバルチャンネルとは別で指定できる。</td>
     </tr>
     <tr>
-      <td>ngword</td>
-      <td>[] (設定なし)</td>
-      <td>NGワード設定。ここに設定されたワードを発言したプレイヤーは、NGワード部分がマスクされる。</td>
+      <td>formatConstraint</td>
+      <td>['%username', '%msg']</td>
+      <td>formatコマンド実行時に、必ず含まれる必要があるキーワード。</td>
     </tr>
     <tr>
       <td>sendBroadcastChannelChatToDynmap</td>
       <td>true</td>
       <td>ブロードキャストチャンネルの発言内容を、dynmapに送信するかどうか。dynmapがロードされていない場合は、この設定は無視される（false扱い）。</td>
+    </tr>
+    <tr>
+      <td>sendFormattedMessageToDynmap</td>
+      <td>false</td>
+      <td>dynmapへ送信するときに、チャンネルのフォーマットを反映して送信するかどうか。</td>
+    </tr>
+    <tr>
+      <td>dynmapChannel</td>
+      <td>'' (設定なし)</td>
+      <td>dynmapのWebUIから発言された発言内容を表示するチャンネル。</td>
+    </tr>
+    <tr>
+      <td>ngword</td>
+      <td>[] (設定なし)</td>
+      <td>NGワード設定。ここに設定されたワードを発言したプレイヤーは、NGワード部分がマスクされる。</td>
     </tr>
     <tr>
       <td>ngwordAction</td>
@@ -79,7 +99,7 @@
     </tr>
     <tr>
       <td>japanizeLine1Format</td>
-      <td>%msg (%japanize)</td>
+      <td>%msg &7(%japanize)</td>
       <td>japanizeDisplayLine が 1 のときの、表示フォーマットを設定する。</td>
     </tr>
     <tr>
