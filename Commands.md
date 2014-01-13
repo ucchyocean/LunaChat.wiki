@@ -42,8 +42,10 @@
 * `/ch invite (name)` - 指定した人をチャンネルチャットに招待します。
 * `/ch kick (name)` - 指定した人をチャンネルチャットからキックします。
 * `/ch ban (name)` - 指定した人をチャンネルチャットからBANします。
+* `/ch ban (name) [minutes]` - 指定した人を指定した分間、BANします。
 * `/ch pardon (name)` - 指定した人のBANを解除します。
 * `/ch mute (name)` - 指定した人をチャンネルチャットからMuteします。
+* `/ch mute (name) [minutes]` - 指定した人を指定した分間、Muteします。
 * `/ch unmute (name)` - 指定した人のMuteを解除します。
 * `/ch remove` - チャンネルを削除します。
 * `/ch format (format)` - チャンネルのメッセージフォーマットを設定します。<br />キーワード付きで設定できます。<a href="https://github.com/ucchyocean/LunaChat/wiki/Commands#%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%83%E3%83%88%E8%A9%B3%E7%B4%B0">詳細は後述</a>。
