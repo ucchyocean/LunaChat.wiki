@@ -1,17 +1,22 @@
 # 開発者向け情報 - LunaChatのカスタムイベント
 
-LunaChatのカスタムイベントは、下記の一覧表にまとめます。<br/>
-いずれもCancellableが実装されており、`event.setCancelled(true);` で処理をキャンセルさせることが可能になっております。
+LunaChat v2.5.8 の段階でのイベント一覧です。
+
+LunaChatChannelMessageEvent以外のイベントにはCancellableが実装されており、`event.setCancelled(true);` で処理をキャンセルさせることが可能になっております。
 
 <table border="1" cellspacing="0" cellpadding="0">
 	<tbody>
 		<tr>
-			<td rowspan=7 valign=top><b>LunaChatChannelChatEvent</b></td>
-			<td colspan=2><b>チャンネルでチャット発言されたときに発生するイベント</b></td>
+			<td rowspan=8 valign=top><b>LunaChatChannelChatEvent</b></td>
+			<td colspan=2><b>チャンネルでプレイヤーがチャット発言をしたときに発生するイベント。</b></td>
 		</tr>
 		<tr>
 			<td>getChannelName</td>
 			<td>発言されたチャンネル名を取得します</td>
+		</tr>
+		<tr>
+			<td>getPlayer</td>
+			<td>発言したプレイヤーを取得します</td>
 		</tr>
 		<tr>
 			<td>getPreReplaceMessage</td>
@@ -34,12 +39,46 @@ LunaChatのカスタムイベントは、下記の一覧表にまとめます。
 			<td>メッセージフォーマットを上書き設定します</td>
 		</tr>
 		<tr>
-			<td rowspan=3 valign=top><b>LunaChatChannelCreateEvent</b></td>
+			<td rowspan=7 valign=top><b>LunaChatChannelMessageEvent</b></td>
+			<td colspan=2><b>チャンネルにメッセージが送信されたときに発生するイベント。
+				システムメッセージなどはもちろん、チャット発言も含みます。
+				このイベントはキャンセル不可です。</b></td>
+		</tr>
+		<tr>
+			<td>getChannelName</td>
+			<td>発言されたチャンネル名を取得します</td>
+		</tr>
+		<tr>
+			<td>getPlayer</td>
+			<td>発言したプレイヤーを取得します。ただし、システムメッセージなどの場合はnullになります。</td>
+		</tr>
+		<tr>
+			<td>getMessage</td>
+			<td>メッセージの内容を取得します</td>
+		</tr>
+		<tr>
+			<td>getRecipients</td>
+			<td>メッセージを受信するプレイヤーリストを取得します</td>
+		</tr>
+		<tr>
+			<td>setMessage</td>
+			<td>メッセージの内容を上書き設定します</td>
+		</tr>
+		<tr>
+			<td>setRecipients</td>
+			<td>メッセージを受信するプレイヤーリストを上書き設定します</td>
+		</tr>
+		<tr>
+			<td rowspan=4 valign=top><b>LunaChatChannelCreateEvent</b></td>
 			<td colspan=2><b>チャンネルが新規作成されたときに発生するイベント</b></td>
 		</tr>
 		<tr>
 			<td>getChannelName</td>
 			<td>作成されるチャンネル名を取得します</td>
+		</tr>
+		<tr>
+			<td>getSender</td>
+			<td>チャンネルを作成した人を取得します</td>
 		</tr>
 		<tr>
 			<td>setChannelName</td>
@@ -58,12 +97,16 @@ LunaChatのカスタムイベントは、下記の一覧表にまとめます。
 			<td>変化後のメンバーを取得します</td>
 		</tr>
 		<tr>
-			<td rowspan=4 valign=top><b>LunaChatChannelOptionChangedEvent</b></td>
+			<td rowspan=5 valign=top><b>LunaChatChannelOptionChangedEvent</b></td>
 			<td colspan=2><b>チャンネルの設定が変化したときに発生するイベント</b></td>
 		</tr>
 		<tr>
 			<td>getChannelName</td>
 			<td>設定が変化したチャンネル名を取得します</td>
+		</tr>
+		<tr>
+			<td>getSender</td>
+			<td>チャンネルのオプションを変更した人を取得します</td>
 		</tr>
 		<tr>
 			<td>getOptions</td>
@@ -74,7 +117,7 @@ LunaChatのカスタムイベントは、下記の一覧表にまとめます。
 			<td>変化後の設定を上書き設定します</td>
 		</tr>
 		<tr>
-			<td rowspan=2 valign=top><b>LunaChatChannelRemoveEvent</b></td>
+			<td rowspan=3 valign=top><b>LunaChatChannelRemoveEvent</b></td>
 			<td colspan=2><b>チャンネルが削除されるときに発生するイベント</b></td>
 		</tr>
 		<tr>
@@ -82,12 +125,20 @@ LunaChatのカスタムイベントは、下記の一覧表にまとめます。
 			<td>削除されるチャンネル名を取得します</td>
 		</tr>
 		<tr>
-			<td rowspan=5 valign=top><b>LunaChatPostJapanizeEvent</b></td>
+			<td>getSender</td>
+			<td>チャンネルを削除した人を取得します</td>
+		</tr>
+		<tr>
+			<td rowspan=6 valign=top><b>LunaChatPostJapanizeEvent</b></td>
 			<td colspan=2><b>ローマ字のカナ変換が行われた後に発生するイベント</b></td>
 		</tr>
 		<tr>
 			<td>getChannelName</td>
 			<td>発言先チャンネル名を取得します。ただし、チャンネルに関連の無い変換の場合はnullとなります。</td>
+		</tr>
+		<tr>
+			<td>getPlayer</td>
+			<td>発言したプレイヤーを取得します。ただし、プレイヤーに関連の無い変換の場合はnullとなります。</td>
 		</tr>
 		<tr>
 			<td>getOriginal</td>
@@ -103,5 +154,4 @@ LunaChatのカスタムイベントは、下記の一覧表にまとめます。
 		</tr>
 	</tbody>
 </table>
-
 
