@@ -55,6 +55,8 @@
 ## 管理者用コマンド
 
 * `/ch template  (number) (template...)` - メッセージフォーマットのテンプレートを登録します。<br />テンプレートを使用するには、`/ch format (format)`コマンドで、置き換えキーワード`%`の後にテンプレート番号を書いて設定してください。
+* `/ch check` - モデレータがいないチャンネルを一覧します。
+* `/ch check remove` - `/ch check` で一覧されたチャンネルを全て削除します。
 * `/ch reload` - config.ymlの再読み込みをします。
 * `/jp (name) off` - 指定したプレイヤーのチャット日本語変換をオフにします。
 * `/jp (name) on` - 指定したプレイヤーのチャット日本語変換をオンにします。
@@ -308,8 +310,18 @@
       <th>デフォルト権限設定</th>
     </tr>
     <tr>
+      <td>全チャンネルのモデレータコマンドすべて</td>
+      <td>lunachat-admin.mod-all-channels</td>
+      <td>OPのみ</td>
+    </tr>
+    <tr>
       <td>/ch template</td>
       <td>lunachat-admin.template</td>
+      <td>OPのみ</td>
+    </tr>
+    <tr>
+      <td>/ch check</td>
+      <td>lunachat-admin.check</td>
       <td>OPのみ</td>
     </tr>
     <tr>
