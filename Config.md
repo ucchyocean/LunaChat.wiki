@@ -95,7 +95,7 @@ Vault がロードされていない場合は、この設定は無視される�
     </tr>
     <tr>
       <td>normalChatMessageFormat</td>
-      <td><pre>%prefix&f<%username>%suffix&f %msg</pre></td>
+      <td><pre>%prefix&f&lt;%username&gt;%suffix&f %msg</pre></td>
       <td>enableNormalChatMessageFormat = true の時に適用される、チャット装飾のフォーマット設定。</td>
     </tr>
     <tr>
