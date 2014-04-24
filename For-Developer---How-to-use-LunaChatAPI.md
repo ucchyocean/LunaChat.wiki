@@ -15,7 +15,7 @@ if ( getServer().getPluginManager().isPluginEnables("LunaChat") ) {
 ## 全チャンネルを取得する
 
 <pre>
-Collection<Channel> channels = lunachatapi.getChannels();
+Collection&lt;Channel&gt; channels = lunachatapi.getChannels();
 </pre>
 
 ## チャンネルを作成して、参加者を追加する
