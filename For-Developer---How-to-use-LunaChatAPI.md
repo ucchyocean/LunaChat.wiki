@@ -23,7 +23,7 @@ Collection&lt;Channel&gt; channels = lunachatapi.getChannels();
 ※ 最初に参加するプレイヤーは、自動的にチャンネルモデレータに設定されることに注意してください。
 
 <pre>
-Channel channel = createChannel("TestChannel");
+Channel channel = lunachatapi.createChannel("TestChannel");
 channel.addMember(ChannelPlayer.getChannelPlayer(playerA));
 channel.addMember(ChannelPlayer.getChannelPlayer(playerB));
 channel.addMember(ChannelPlayer.getChannelPlayer(playerC));
