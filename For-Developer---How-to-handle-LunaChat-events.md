@@ -1,6 +1,6 @@
 # 開発者向け情報 - LunaChatのカスタムイベント
 
-LunaChat v2.5.8 の段階でのイベント一覧です。
+LunaChat v2.6.4 の段階でのイベント一覧です。
 
 LunaChatChannelMessageEvent以外のイベントにはCancellableが実装されており、`event.setCancelled(true);` で処理をキャンセルさせることが可能になっております。
 
