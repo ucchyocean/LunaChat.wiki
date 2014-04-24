@@ -85,7 +85,7 @@ LunaChatChannelMessageEvent以外のイベントにはCancellableが実装され
 			<td>作成されるチャンネル名を上書き設定します</td>
 		</tr>
 		<tr>
-			<td rowspan=3 valign=top><b>LunaChatChannelMemberChangedEvent</b></td>
+			<td rowspan=4 valign=top><b>LunaChatChannelMemberChangedEvent</b></td>
 			<td colspan=2><b>チャンネルのメンバーが変化したときに発生するイベント</b></td>
 		</tr>
 		<tr>
@@ -93,8 +93,12 @@ LunaChatChannelMessageEvent以外のイベントにはCancellableが実装され
 			<td>メンバーが変化したチャンネル名を取得します</td>
 		</tr>
 		<tr>
-			<td>getMembers</td>
-			<td>変化後のメンバーを取得します</td>
+			<td>getMembersBefore</td>
+			<td>変更前のメンバーリストを取得します</td>
+		</tr>
+		<tr>
+			<td>getMembersAfter</td>
+			<td>変更後のメンバーリストを取得します</td>
 		</tr>
 		<tr>
 			<td rowspan=5 valign=top><b>LunaChatChannelOptionChangedEvent</b></td>
