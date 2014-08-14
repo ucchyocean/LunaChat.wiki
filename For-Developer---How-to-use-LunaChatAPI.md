@@ -6,7 +6,7 @@ depend または softDepend に LunaChat を追加してから、
 
 <pre>
 LunaChatAPI lunachatapi;
-if ( getServer().getPluginManager().isPluginEnables("LunaChat") ) {
+if ( getServer().getPluginManager().isPluginEnabled("LunaChat") ) {
     LunaChat lunachat = (LunaChat)getServer().getPluginManager().getPlugin("LunaChat");
     lunachatapi = lunachat.getLunaChatAPI();
 }
