@@ -97,6 +97,7 @@
 * `color` - チャンネルのチャンネルカラーを指定（キーワード`%color`で使用できます。）
 * `broadcast` - チャンネルをブロードキャストチャンネル（発言内容が全プレイヤーに表示される）に設定するかどうか、true/false で指定
 * `range` - チャンネルの可聴範囲指定　broadcast=false の場合は無視されます。range=world でワールドチャット、range=30 で30マスの範囲チャットになります。
+* `allowcc` - チャンネルにおけるカラーコードの使用可否を、true/false で指定。false にすると、そのチャンネルではカラーコード（&?）が使用できなくなります。
 
 指定例）`/ch option description=パスワードつきの部屋だよ！ password=12345 visible=true color=red`
 
@@ -246,7 +247,12 @@
       <td>全てのプレイヤー</td>
     </tr>
     <tr>
-      <td>この表に書かれている全てのコマンド権限</td>
+      <td>カラーコードの使用権限</td>
+      <td>lunachat.allowcc</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>この表に書かれている全ての権限</td>
       <td>lunachat.*</td>
       <td>　</td>
     </tr>
@@ -292,6 +298,11 @@
     <tr>
       <td>/ch option visible=...</td>
       <td>lunachat.option.visible</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch option allowcc=...</td>
+      <td>lunachat.option.allowcc</td>
       <td>全てのプレイヤー</td>
     </tr>
     <tr>
