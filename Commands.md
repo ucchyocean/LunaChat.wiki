@@ -12,6 +12,9 @@
 * `/ch leave` - 参加しているチャンネルから退出します。
 * `/ch list` - チャンネルのリストを表示します。<br />現在の発言先に設定されているチャンネルは赤で、参加しているチャンネルは白で、非表示のチャンネルは暗い青で、参加していないチャンネルはグレーで表示されます。<br />数字は、参加人数（オンライン人数/総参加人数）が表示されます。
 * `/ch info [channel]` - チャンネルの情報を表示します。<br />チャンネルの指定を省略すると、現在自分が居るチャンネルの情報が表示されます。<br />オンラインのメンバーは白で、非表示にしているメンバーは暗い青で、オフラインのメンバーはグレーで表示されます。<br />チャンネルモデレーターは、名前の前に「@」が付いています。
+* `/ch log [channel] [d=date] [p=player] [f=filter]` - チャンネルの発言ログ（当日の分）を表示します。  
+過去の日付のログを参照する場合は、/ch log d=0920 のように、d= の後に4桁の数字で、参照したい日付を指定してください。  
+ログをプレイヤー名でフィルタしたい場合は p=(プレイヤー名) を、発言内容でフィルタしたい場合は f=(キーワード) を指定してください。
 * `/ch accept` - 招待を受けてチャンネルチャットに入室します。
 * `/ch deny` - 招待を拒否します。
 * `/ch hide [channel]` - 指定したチャンネルの発言内容を非表示にします。<br />チャンネルの指定を省略すると、現在自分が居るチャンネルが非表示になります。
@@ -57,6 +60,10 @@
 * `/ch template  (number) (template...)` - メッセージフォーマットのテンプレートを登録します。<br />テンプレートを使用するには、`/ch format (format)`コマンドで、置き換えキーワード`%`の後にテンプレート番号を書いて設定してください。
 * `/ch check` - モデレータがいないチャンネルを一覧します。
 * `/ch check remove` - `/ch check` で一覧されたチャンネルを全て削除します。
+* `/ch dictionary add (from) (to)` - 日本語変換するときの単語辞書に、新しい内容を登録します。`/ch dictionary` は `/ch dic` に短縮可能です。fromにマッチングさせるワードを、toに置き換えられる文字列を指定してください。  
+実行例）`/ch dic add google グーグル`
+* `/ch dictionary remove (word)` - 日本語変換するときの単語辞書から、指定した単語を削除します。
+* `/ch dictionary view` - 日本語変換に登録されている単語を表示します。
 * `/ch reload` - config.ymlの再読み込みをします。
 * `/jp (name) off` - 指定したプレイヤーのチャット日本語変換をオフにします。
 * `/jp (name) on` - 指定したプレイヤーのチャット日本語変換をオンにします。
@@ -207,6 +214,11 @@
       <td>全てのプレイヤー</td>
     </tr>
     <tr>
+      <td>/ch log</td>
+      <td>lunachat.log</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
       <td>/ch create</td>
       <td>lunachat.create</td>
       <td>全てのプレイヤー</td>
@@ -328,6 +340,11 @@
       <td>OPのみ</td>
     </tr>
     <tr>
+      <td>全チャンネルの発言内容表示<br/>config.ymlで`opListenAllChannel: true`にしてください。</td>
+      <td>lunachat-admin.listen-all-channels</td>
+      <td>OPのみ</td>
+    </tr>
+    <tr>
       <td>/ch template</td>
       <td>lunachat-admin.template</td>
       <td>OPのみ</td>
@@ -335,6 +352,11 @@
     <tr>
       <td>/ch check</td>
       <td>lunachat-admin.check</td>
+      <td>OPのみ</td>
+    </tr>
+    <tr>
+      <td>/ch dictionary</td>
+      <td>lunachat-admin.dictionary</td>
       <td>OPのみ</td>
     </tr>
     <tr>
