@@ -340,7 +340,7 @@
       <td>OPのみ</td>
     </tr>
     <tr>
-      <td>全チャンネルの発言内容表示<br/>config.ymlで`opListenAllChannel: true`にしてください。</td>
+      <td>全チャンネルの発言内容表示<br/>config.ymlで opListenAllChannel: true にしてください。</td>
       <td>lunachat-admin.listen-all-channels</td>
       <td>OPのみ</td>
     </tr>
