@@ -54,9 +54,9 @@
 * `/ch mute (name) [minutes]` - 指定した人を指定した分間、Muteします。
 * `/ch unmute (name)` - 指定した人のMuteを解除します。
 * `/ch remove` - チャンネルを削除します。
-* `/ch format (format)` - チャンネルのメッセージフォーマットを設定します。<br />キーワード付きで設定できます。<a href="https://github.com/ucchyocean/LunaChat/wiki/Commands#%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%83%E3%83%88%E8%A9%B3%E7%B4%B0">詳細は後述</a>。
-* `/ch moderator (player...)` - チャンネルのモデレーターを設定します。<br />複数人をいっぺんに指定可能です。モデレーターから外す人は、名前の前にマイナス「-」を付けてください。<a href="https://github.com/ucchyocean/LunaChat/wiki/Commands#%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%E3%83%A2%E3%83%87%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC%E8%A8%AD%E5%AE%9A%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AE%E8%A9%B3%E7%B4%B0">詳細は後述</a>。
-* `/ch option (key=value...)` - チャンネルのオプションを設定します。<a href="https://github.com/ucchyocean/LunaChat/wiki/Commands#%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3%E8%A9%B3%E7%B4%B0">詳細は後述</a>。
+* `/ch format (format)` - チャンネルのメッセージフォーマットを設定します。<br />キーワード付きで設定できます。詳細は後述。
+* `/ch moderator (player...)` - チャンネルのモデレーターを設定します。<br />複数人をいっぺんに指定可能です。モデレーターから外す人は、名前の前にマイナス「-」を付けてください。詳細は後述。
+* `/ch option (key=value...)` - チャンネルのオプションを設定します。詳細は後述。
 
 ## 管理者用コマンド
 
@@ -102,6 +102,7 @@
 下記のオプションを設定可能です。
 
 * `description` - チャンネルの説明文
+* `alias` - チャンネルの別名。別名を設定すると別名を指定して入室することも可能になります。空にすることで、別名を削除できます。
 * `password` - チャンネルのパスワード（空にすることで、パスワード認証なしになります。）
 * `visible` - チャンネルのリストに表示するかどうかを、true/false で指定
 * `color` - チャンネルのチャンネルカラーを指定（キーワード`%color`で使用できます。）
@@ -152,8 +153,18 @@
       <td>全てのプレイヤー</td>
     </tr>
     <tr>
+      <td>/ch join (チャンネル名)</td>
+      <td>lunachat.join.(チャンネル名)</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
       <td>/ch leave</td>
       <td>lunachat.leave</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch leave (チャンネル名)</td>
+      <td>lunachat.leave.(チャンネル名)</td>
       <td>全てのプレイヤー</td>
     </tr>
     <tr>
@@ -222,6 +233,11 @@
       <td>全てのプレイヤー</td>
     </tr>
     <tr>
+      <td>/ch log (チャンネル名)</td>
+      <td>lunachat.log.(チャンネル名)</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
       <td>/ch create</td>
       <td>lunachat.create</td>
       <td>全てのプレイヤー</td>
@@ -264,6 +280,11 @@
     <tr>
       <td>カラーコードの使用権限</td>
       <td>lunachat.allowcc</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>チャンネルへの発言権限</td>
+      <td>lunachat.speak.(チャンネル名)</td>
       <td>全てのプレイヤー</td>
     </tr>
     <tr>
