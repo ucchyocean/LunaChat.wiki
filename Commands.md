@@ -312,6 +312,11 @@
       <td>全てのプレイヤー</td>
     </tr>
     <tr>
+      <td>/ch option alias=...</td>
+      <td>lunachat.option.alias</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
       <td>/ch option color=...</td>
       <td>lunachat.option.color</td>
       <td>全てのプレイヤー</td>
