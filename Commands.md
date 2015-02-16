@@ -109,6 +109,7 @@
 * `broadcast` - チャンネルをブロードキャストチャンネル（発言内容が全プレイヤーに表示される）に設定するかどうか、true/false で指定
 * `range` - チャンネルの可聴範囲指定　broadcast=false の場合は無視されます。range=world でワールドチャット、range=30 で30マスの範囲チャットになります。
 * `allowcc` - チャンネルにおけるカラーコードの使用可否を、true/false で指定。false にすると、そのチャンネルではカラーコード（&?）が使用できなくなります。
+* `japanize` - チャンネルごとのJapanize変換タイプ。none/kana/googleime/socialime で指定。空にすることで、config.yml の JapanizeType に従った変換動作になります。
 
 指定例）`/ch option description=パスワードつきの部屋だよ！ password=12345 visible=true color=red`
 
@@ -344,6 +345,11 @@
     <tr>
       <td>/ch option allowcc=...</td>
       <td>lunachat.option.allowcc</td>
+      <td>全てのプレイヤー</td>
+    </tr>
+    <tr>
+      <td>/ch option japanize=...</td>
+      <td>lunachat.option.japanize</td>
       <td>全てのプレイヤー</td>
     </tr>
     <tr>
