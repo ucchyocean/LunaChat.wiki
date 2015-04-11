@@ -45,7 +45,7 @@
 
 チャンネルモデレーターは、チャンネルを最初に作った人に設定されます。
 
-* `/ch invite (name)` - 指定した人をチャンネルチャットに招待します。
+* `/ch invite (name)` - 指定した人をチャンネルチャットに招待します。<br />`/ch invite (name) force [channel]` - 指定した人をチャンネルチャットに強制参加させます。forceの実行には、"lunachat-admin.force-invite" 権限が必要です。 
 * `/ch kick (name)` - 指定した人をチャンネルチャットからキックします。
 * `/ch ban (name)` - 指定した人をチャンネルチャットからBANします。
 * `/ch ban (name) [minutes]` - 指定した人を指定した分間、BANします。
@@ -402,6 +402,11 @@
     <tr>
       <td>/jp (name) on|off</td>
       <td>lunachat-admin.japanize-other</td>
+      <td>OPのみ</td>
+    </tr>
+    <tr>
+      <td>/ch invite (player) force [channel]</td>
+      <td>lunachat-admin.force-invite</td>
       <td>OPのみ</td>
     </tr>
     <tr>
