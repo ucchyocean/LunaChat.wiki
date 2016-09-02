@@ -9,6 +9,7 @@
 
 * `/ch create (channel) [description]` - チャンネルを作成します。
 * `/ch join (channel)` - チャンネルに参加します。
+* `/ch join !` - 発言先を通常チャットに変更します。
 * `/ch leave` - 参加しているチャンネルから退出します。
 * `/ch list` - チャンネルのリストを表示します。<br />現在の発言先に設定されているチャンネルは赤で、参加しているチャンネルは白で、非表示のチャンネルは暗い青で、参加していないチャンネルはグレーで表示されます。<br />数字は、参加人数（オンライン人数/総参加人数）が表示されます。
 * `/ch info [channel]` - チャンネルの情報を表示します。<br />チャンネルの指定を省略すると、現在自分が居るチャンネルの情報が表示されます。<br />オンラインのメンバーは白で、非表示にしているメンバーは暗い青で、オフラインのメンバーはグレーで表示されます。<br />チャンネルモデレーターは、名前の前に「@」が付いています。
@@ -81,19 +82,22 @@
 フォーマットには、下記のキーワードを設定可能です。
 
 * `%ch` - チャンネル名
-* `%player` - 発言したプレイヤーのプレイヤー名
+* `%color` - チャンネルカラー（設定されていなければ、白）
 * `%username` - 発言したプレイヤーの表示名
-* `%msg` - メッセージ（発言内容）
+* `%player` - 発言したプレイヤーのプレイヤー名
+* `%world` - 発言したワールド名
 * `%prefix` - PermissionsExに設定するprefix（Vaultがロードされている必要があります）
 * `%suffix` - PermissionsExに設定するsuffix（Vaultがロードされている必要があります）
-* `%color` - チャンネルカラー（設定されていなければ、白）
+* `%date` - 日付
+* `%time` - 時刻
 * `%to` - プライベートメッセージの時の、会話先プレイヤー名
 * `%0` ～ `%9` - 対応するIDのテンプレートの内容
 * `&?` - カラーコード
+* `%msg` - メッセージ（発言内容）
 
 デフォルトのメッセージフォーマットは、下記のようになっています。
 
-`&a[%ch]%prefix%username%suffix&a: %color%msg`
+`&f[%color%ch&f]%prefix%username%suffix&a:&f %msg`
 
 ## チャンネルオプション詳細
 
@@ -109,7 +113,7 @@
 * `broadcast` - チャンネルをブロードキャストチャンネル（発言内容が全プレイヤーに表示される）に設定するかどうか、true/false で指定
 * `range` - チャンネルの可聴範囲指定　broadcast=false の場合は無視されます。range=world でワールドチャット、range=30 で30マスの範囲チャットになります。
 * `allowcc` - チャンネルにおけるカラーコードの使用可否を、true/false で指定。false にすると、そのチャンネルではカラーコード（&?）が使用できなくなります。
-* `japanize` - チャンネルごとのJapanize変換タイプ。none/kana/googleime/socialime で指定。空を指定する(`/ch option japanize=`)ことで、config.yml の JapanizeType に従った変換動作に戻ります。
+* `japanize` - チャンネルごとのJapanize変換タイプ。none/kana/googleime で指定。空を指定する(`/ch option japanize=`)ことで、config.yml の JapanizeType に従った変換動作に戻ります。
 
 指定例）`/ch option description=パスワードつきの部屋だよ！ password=12345 visible=true color=red`
 
