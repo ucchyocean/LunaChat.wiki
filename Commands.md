@@ -18,11 +18,11 @@
 ログをプレイヤー名でフィルタしたい場合は p=(プレイヤー名) を、発言内容でフィルタしたい場合は f=(キーワード) を指定してください。
 * `/ch accept` - 招待を受けてチャンネルチャットに入室します。
 * `/ch deny` - 招待を拒否します。
-* `/ch hide [channel]` - 指定したチャンネルの発言内容を非表示にします。<br />チャンネルの指定を省略すると、現在自分が居るチャンネルが非表示になります。
-* `/ch hide (player)` - 指定したプレイヤーの発言内容を非表示にします。
+* `/ch hide (channel)` または `/ch hide channel (channel)` - 指定したチャンネルの発言内容を非表示にします。<br />チャンネルの指定を省略すると、現在自分が居るチャンネルが非表示になります。
+* `/ch hide (player)` または `/ch hide player (player)` - 指定したプレイヤーの発言内容を非表示にします。
 * `/ch hide list` - 現在非表示にしているチャンネルとプレイヤーのリストを表示します。
-* `/ch unhide [channel]` - 指定したチャンネルの発言内容を表示に戻します。
-* `/ch unhide (player)` - 指定したプレイヤーの発言内容を表示に戻します。
+* `/ch unhide (channel)` または `/ch unhide channel (channel)` - 指定したチャンネルの発言内容を表示に戻します。
+* `/ch unhide (player)` または `/ch unhide player (player)` - 指定したプレイヤーの発言内容を表示に戻します。
 * `/ch` または `/ch help` - ヘルプを表示します。
 
 #### msgコマンド（tellコマンド）
@@ -47,13 +47,13 @@
 チャンネルモデレーターは、チャンネルを最初に作った人に設定されます。
 
 * `/ch invite (name)` - 指定した人をチャンネルチャットに招待します。 
-* `/ch kick (name)` - 指定した人をチャンネルチャットからキックします。
-* `/ch ban (name)` - 指定した人をチャンネルチャットからBANします。
+* `/ch kick (name) [channel]` - 指定した人をチャンネルチャットからキックします。
+* `/ch ban (name) [channel]` - 指定した人をチャンネルチャットからBANします。
 * `/ch ban (name) [minutes]` - 指定した人を指定した分間、BANします。
-* `/ch pardon (name)` - 指定した人のBANを解除します。
-* `/ch mute (name)` - 指定した人をチャンネルチャットからMuteします。
+* `/ch pardon (name) [channel]` - 指定した人のBANを解除します。
+* `/ch mute (name) [channel]` - 指定した人をチャンネルチャットからMuteします。
 * `/ch mute (name) [minutes]` - 指定した人を指定した分間、Muteします。
-* `/ch unmute (name)` - 指定した人のMuteを解除します。
+* `/ch unmute (name) [channel]` - 指定した人のMuteを解除します。
 * `/ch remove` - チャンネルを削除します。
 * `/ch format (format)` - チャンネルのメッセージフォーマットを設定します。<br />キーワード付きで設定できます。詳細は後述。
 * `/ch moderator (player...)` - チャンネルのモデレーターを設定します。<br />複数人をいっぺんに指定可能です。モデレーターから外す人は、名前の前にマイナス「-」を付けてください。詳細は後述。
@@ -68,6 +68,7 @@
 実行例）`/ch dic add google グーグル`
 * `/ch dictionary remove (word)` - 日本語変換するときの単語辞書から、指定した単語を削除します。
 * `/ch dictionary view` - 日本語変換に登録されている単語を表示します。
+* `/ch set default (player) (channel)` - 指定したプレイヤーの発言先を、指定したチャンネルに設定します。
 * `/ch reload` - config.ymlの再読み込みをします。
 * `/jp (name) off` - 指定したプレイヤーのチャット日本語変換をオフにします。
 * `/jp (name) on` - 指定したプレイヤーのチャット日本語変換をオンにします。
