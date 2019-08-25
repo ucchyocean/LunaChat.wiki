@@ -400,6 +400,11 @@
       <td>OPのみ</td>
     </tr>
     <tr>
+      <td>/ch set</td>
+      <td>lunachat-admin.set</td>
+      <td>OPのみ</td>
+    </tr>
+    <tr>
       <td>/ch reload</td>
       <td>lunachat-admin.reload</td>
       <td>OPのみ</td>
