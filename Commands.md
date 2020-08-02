@@ -26,7 +26,7 @@
 * `/ch` または `/ch help` - ヘルプを表示します。
 
 #### msgコマンド（tellコマンド）
-1:1チャット用コマンド message、省略形 msg または tell、デフォルトで全ユーザーが使用可能です。<br/>
+1:1チャット用コマンド message、省略形 msg または tell、m、t、w、デフォルトで全ユーザーが使用可能です。<br/>
 ※ デフォルトの tellコマンドの挙動を上書きします。
 
 * `/tell (name) [message]` - 指定した人との1:1チャットを開始・送信します。
@@ -62,8 +62,6 @@
 ## 管理者用コマンド
 
 * `/ch template  (number) (template...)` - メッセージフォーマットのテンプレートを登録します。<br />テンプレートを使用するには、`/ch format (format)`コマンドで、置き換えキーワード`%`の後にテンプレート番号を書いて設定してください。
-* `/ch check` - モデレータがいないチャンネルを一覧します。
-* `/ch check remove` - `/ch check` で一覧されたチャンネルを全て削除します。
 * `/ch dictionary add (from) (to)` - 日本語変換するときの単語辞書に、新しい内容を登録します。`/ch dictionary` は `/ch dic` に短縮可能です。fromにマッチングさせるワードを、toに置き換えられる文字列を指定してください。  
 実行例）`/ch dic add google グーグル`
 * `/ch dictionary remove (word)` - 日本語変換するときの単語辞書から、指定した単語を削除します。
@@ -84,21 +82,23 @@
 
 * `%ch` - チャンネル名
 * `%color` - チャンネルカラー（設定されていなければ、白）
-* `%username` - 発言したプレイヤーの表示名
+* `%displayname` - 発言したプレイヤーの表示名
 * `%player` - 発言したプレイヤーのプレイヤー名
+* `%server` - 発言者の接続サーバー名（BungeeCord側に導入したときに有効です）
 * `%world` - 発言したワールド名
-* `%prefix` - PermissionsExに設定するprefix（Vaultがロードされている必要があります）
-* `%suffix` - PermissionsExに設定するsuffix（Vaultがロードされている必要があります）
+* `%prefix` - プレフィックス（Vaultとパーミッション管理プラグインが導入されている場合に置き換えられます）
+* `%suffix` - サフィックス（Vaultとパーミッション管理プラグインが導入されている場合に置き換えられます）
 * `%date` - 日付
 * `%time` - 時刻
 * `%to` - プライベートメッセージの時の、会話先プレイヤー名
 * `%0` ～ `%9` - 対応するIDのテンプレートの内容
-* `&?` - カラーコード
+* `&?` - カラーコード（? は 0～9a～f）
+* `#???`または`#??????` - カラーコード（? は 0～9a～f）
 * `%msg` - メッセージ（発言内容）
 
 デフォルトのメッセージフォーマットは、下記のようになっています。
 
-`&f[%color%ch&f]%prefix%username%suffix&a:&f %msg`
+`&f[%color%ch&f]%prefix%displayname%suffix&a:&f %msg`
 
 ## チャンネルオプション詳細
 
@@ -112,7 +112,7 @@
 * `visible` - チャンネルのリストに表示するかどうかを、true/false で指定
 * `color` - チャンネルのチャンネルカラーを指定（キーワード`%color`で使用できます。）
 * `broadcast` - チャンネルをブロードキャストチャンネル（発言内容が全プレイヤーに表示される）に設定するかどうか、true/false で指定
-* `range` - チャンネルの可聴範囲指定　broadcast=false の場合は無視されます。range=world でワールドチャット、range=30 で30マスの範囲チャットになります。
+* `range` - チャンネルの可聴範囲指定　broadcast=false の場合は無視されます。BungeeCord側に導入したときは無視されます。range=world でワールドチャット、range=30 で30マスの範囲チャットになります。
 * `allowcc` - チャンネルにおけるカラーコードの使用可否を、true/false で指定。false にすると、そのチャンネルではカラーコード（&?）が使用できなくなります。
 * `japanize` - チャンネルごとのJapanize変換タイプ。none/kana/googleime で指定。空を指定する(`/ch option japanize=`)ことで、config.yml の JapanizeType に従った変換動作に戻ります。
 
